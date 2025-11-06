@@ -1,14 +1,35 @@
-body { background:greenyellow;
-    
+body {
+  background: greenyellow;
 }
 
-h1, h2{
-    text-align: center;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
-    color: azure;
+h1,
+h2 {
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: azure;
 }
 
-p{
-    text-align: center;
-    color: brown;
+p {
+  text-align: center;
+  color: brown;
+}
+header {
+  background-color: darkblue;
+  padding: 10px;
+  font-family: "Courier New", Courier, monospace;
+  color: white;
+  text-align: center;
+  font-size: 24px;
+}
+section {
+  margin: 20px;
+  padding: 20px;
+  border: 2px solid black;
+  background-color: lightgray;
+}
+a {
+  color: darkred;
+  text-decoration: none;
+  text-align: center;
+  margin-left: 45%;
 }
